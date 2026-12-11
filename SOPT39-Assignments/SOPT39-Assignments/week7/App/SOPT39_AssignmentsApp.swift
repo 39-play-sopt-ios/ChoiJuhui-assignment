@@ -9,9 +9,11 @@ import SwiftUI
 
 @main
 struct SOPT39_AssignmentsApp: App {
+    private let container = DIContainer()
+    
     var body: some Scene {
         WindowGroup {
-            MainTabView()
+            TodoListView(viewModel: container.makeTodoListViewModel())
         }
     }
 }
